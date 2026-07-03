@@ -1,0 +1,7 @@
+# Compiled binary
+/demo-cli
+demo-cli
+
+# Test & build artifacts
+*.test
+*.out
